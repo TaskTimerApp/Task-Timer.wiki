@@ -1,6 +1,6 @@
 **wiki**
 
-* [Home](https://https://github.com/TaskTimerApp/Task-Timer/wiki)
+* [Home](https://github.com/TaskTimerApp/Task-Timer/wiki)
 
 **Our application**
 
