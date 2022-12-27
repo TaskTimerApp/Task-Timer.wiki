@@ -1,3 +1,8 @@
+![splashscreenGIF](https://user-images.githubusercontent.com/119781397/209654720-a23f4df2-4e9e-47ec-9fdf-e7f07ab00e14.gif)
+
+
+
+
 # Login Page
 ## registering or Login the user on the application page 
 
