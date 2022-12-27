@@ -3,7 +3,7 @@
 
 
 
-# Login Page
+# Login Pag
 ## registering or Login the user on the application page 
 
 **If the user does not have an account, he can register through this page**
