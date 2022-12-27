@@ -4,4 +4,4 @@
 
 **Our application**
 
-* [How it works](https://https://github.com/TaskTimerApp/Task-Timer/wiki/UI-previews)
+* [How it works](https://github.com/TaskTimerApp/Task-Timer/wiki/UI-previews)
