@@ -2,9 +2,12 @@
 
 ### **Our application will help you to manage your time by organizing your tasks through the day.**
 
-![TimeTask png](https://user-images.githubusercontent.com/94787761/209580450-e48bd0bb-f67e-4d53-81bc-2c0c0270970b.png)
-(our logo)
 
+
+![splashscreenGIF](https://user-images.githubusercontent.com/119781397/209660031-3d82a774-745e-4b1a-97ed-7973a264cb35.gif)
+
+
+(our logo)
 
 ***
 
