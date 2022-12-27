@@ -1,6 +1,6 @@
 ## **Welcome to the Task-Timer wiki!**
 
-### **Our application will help you to manage your time by organizing your tasks through the day, to let you enjoy with your lovely hobbies!**
+### **Our application will help you to manage your time by organizing your tasks through the day.**
 
 ![TimeTask png](https://user-images.githubusercontent.com/94787761/209580450-e48bd0bb-f67e-4d53-81bc-2c0c0270970b.png)
 (our logo)
