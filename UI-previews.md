@@ -26,8 +26,7 @@
 # Home Page
 
 
-
-![homepage](https://user-images.githubusercontent.com/119781397/209649442-914672b5-e54a-40ee-a35c-0b9a78681a77.jpeg)
+![timerGIF](https://user-images.githubusercontent.com/119781397/209655641-572df280-3032-4e29-9fae-b81e392b7e1a.gif)
 
 (figure.3)
 
