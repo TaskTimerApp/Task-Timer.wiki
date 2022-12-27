@@ -1,6 +1,6 @@
 # Login Page
 ## registering or Login the user on the application page 
-(see figure.1)
+[see figure 1]
 
 **If the user does not have an account, he can register through this page**
 
@@ -13,7 +13,7 @@
 
 # Add task Page
 ## **Here we can add the tasks after adding account or Login in your account** 
-(see figure.2)
+[see figure.2]
 
 ![](https://github.com/Android-bootcamp-Social-media-project/socialKingdom/blob/master/wiki_images/WhatsApp%20Image%202022-12-08%20at%201.02.36%20AM%20(2).jpeg) 
 
